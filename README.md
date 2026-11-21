@@ -14,6 +14,7 @@
 | 4 | Retention & Churn Reduction Part 2 | 🔴 Сложный | [FinanceApp: когортный анализ удержания и экономика по странам](Week4_hard_FinanceApp/) | [#w4-l3](https://memodlike.github.io/portfolio-site/#w4-l3) |
 | 5 | Jobs-to-be-Done in Action Part 1 | 🟢 Легкий | [AJTBD: десять работ клиентов цифрового автострахования](Week5_easy_AJTBD_Jobs/) | [#w5-l1](https://memodlike.github.io/portfolio-site/#w5-l1) |
 | 5 | Jobs-to-be-Done in Action Part 1 | 🟡 Средний | [AJTBD: пять гипотез о новых сегментах автострахования](Week5_medium_AJTBD_Segments/) | [#w5-l2](https://memodlike.github.io/portfolio-site/#w5-l2) |
+| 5 | Jobs-to-be-Done in Action Part 1 | 🔴 Сложный | [AJTBD: пять интервью, граф работ и решения для автострахования](Week5_hard_AJTBD_JobGraph/) | [#w5-l3](https://memodlike.github.io/portfolio-site/#w5-l3) |
 
 ## Отдельный кейс
 
