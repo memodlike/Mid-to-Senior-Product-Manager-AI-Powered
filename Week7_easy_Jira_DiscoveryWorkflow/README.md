@@ -8,6 +8,10 @@
 
 ![Диаграмма Customer Discovery workflow в редакторе Jira, светлая тема. Девять статусов: серые To do, голубые In progress, зелёные Done; одиннадцать именованных переходов; петля «Пересмотреть тест» сверху, «Добрать интервью» снизу; два исхода.](screenshots/01-workflow-diagram.png)
 
+![Редактор workflow в Jira Cloud целиком: заголовок CDP · Customer Discovery Workflow, пометка «Используется в 1 разделе», панель редактора и вся схема с метками переходов.](screenshots/00-jira-workflow-editor.png)
+
+Все снимки сделаны в Jira Cloud: [редактор workflow](screenshots/00-jira-workflow-editor.png), [схема 1:1](screenshots/01-workflow-diagram.png), [доска](screenshots/02-board.png), [меню переходов](screenshots/03-transition-example.png), [карточка CDP-6](screenshots/04-issue-hypothesis.png).
+
 | Требование задания | Где выполнено |
 | :-- | :-- |
 | Статусы | 2 To do, 5 In progress, 2 Done на снимке Jira и в [таблице статусов](workflow.md#статусы) |
