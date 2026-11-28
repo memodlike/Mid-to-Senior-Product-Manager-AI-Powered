@@ -1,0 +1,347 @@
+{
+  "issues": [
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10013",
+      "self": "https://memodlike.atlassian.net/rest/api/3/issue/10013",
+      "key": "CDP-1",
+      "fields": {
+        "summary": "[H03] Оценить отсрочку оплаты для небольших магазинов Лусаки",
+        "issuetype": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10013",
+          "id": "10013",
+          "description": "Проверяемая гипотеза Discovery. Сегмент, проблема, метод, порог и риск.",
+          "iconUrl": "https://memodlike.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10300?size=medium",
+          "name": "Hypothesis",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "status": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/status/10013",
+          "description": "",
+          "iconUrl": "https://memodlike.atlassian.net/",
+          "name": "Research Planning",
+          "id": "10013",
+          "statusCategory": {
+            "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "В работе"
+          }
+        },
+        "labels": [
+          "demo-workflow",
+          "discovery",
+          "h03"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10014",
+      "self": "https://memodlike.atlassian.net/rest/api/3/issue/10014",
+      "key": "CDP-2",
+      "fields": {
+        "summary": "[H01] Консолидировать закупку в Ошакати",
+        "issuetype": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10013",
+          "id": "10013",
+          "description": "Проверяемая гипотеза Discovery. Сегмент, проблема, метод, порог и риск.",
+          "iconUrl": "https://memodlike.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10300?size=medium",
+          "name": "Hypothesis",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "status": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/status/10011",
+          "description": "",
+          "iconUrl": "https://memodlike.atlassian.net/",
+          "name": "Backlog гипотез",
+          "id": "10011",
+          "statusCategory": {
+            "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "К выполнению"
+          }
+        },
+        "labels": [
+          "demo-workflow",
+          "discovery",
+          "h01"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10015",
+      "self": "https://memodlike.atlassian.net/rest/api/3/issue/10015",
+      "key": "CDP-3",
+      "fields": {
+        "summary": "[H02] Повторить корзину ходовых товаров в Соуэто",
+        "issuetype": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10013",
+          "id": "10013",
+          "description": "Проверяемая гипотеза Discovery. Сегмент, проблема, метод, порог и риск.",
+          "iconUrl": "https://memodlike.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10300?size=medium",
+          "name": "Hypothesis",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "status": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/status/10012",
+          "description": "",
+          "iconUrl": "https://memodlike.atlassian.net/",
+          "name": "Ready for Discovery",
+          "id": "10012",
+          "statusCategory": {
+            "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "К выполнению"
+          }
+        },
+        "labels": [
+          "demo-workflow",
+          "discovery",
+          "h02"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10016",
+      "self": "https://memodlike.atlassian.net/rest/api/3/issue/10016",
+      "key": "CDP-4",
+      "fields": {
+        "summary": "[H04] Найти точку доставки по ориентиру и геометке",
+        "issuetype": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10013",
+          "id": "10013",
+          "description": "Проверяемая гипотеза Discovery. Сегмент, проблема, метод, порог и риск.",
+          "iconUrl": "https://memodlike.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10300?size=medium",
+          "name": "Hypothesis",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "status": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/status/10014",
+          "description": "",
+          "iconUrl": "https://memodlike.atlassian.net/",
+          "name": "Recruiting",
+          "id": "10014",
+          "statusCategory": {
+            "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "В работе"
+          }
+        },
+        "labels": [
+          "demo-workflow",
+          "discovery",
+          "h04"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10017",
+      "self": "https://memodlike.atlassian.net/rest/api/3/issue/10017",
+      "key": "CDP-5",
+      "fields": {
+        "summary": "[H05] Собрать заказ по голосовому сообщению",
+        "issuetype": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10013",
+          "id": "10013",
+          "description": "Проверяемая гипотеза Discovery. Сегмент, проблема, метод, порог и риск.",
+          "iconUrl": "https://memodlike.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10300?size=medium",
+          "name": "Hypothesis",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "status": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/status/10015",
+          "description": "",
+          "iconUrl": "https://memodlike.atlassian.net/",
+          "name": "Customer Interviews",
+          "id": "10015",
+          "statusCategory": {
+            "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "В работе"
+          }
+        },
+        "labels": [
+          "demo-workflow",
+          "discovery",
+          "h05"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10018",
+      "self": "https://memodlike.atlassian.net/rest/api/3/issue/10018",
+      "key": "CDP-6",
+      "fields": {
+        "summary": "[H06] Сверить мобильную оплату с номером заказа",
+        "issuetype": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10013",
+          "id": "10013",
+          "description": "Проверяемая гипотеза Discovery. Сегмент, проблема, метод, порог и риск.",
+          "iconUrl": "https://memodlike.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10300?size=medium",
+          "name": "Hypothesis",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "status": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/status/10016",
+          "description": "",
+          "iconUrl": "https://memodlike.atlassian.net/",
+          "name": "Synthesis",
+          "id": "10016",
+          "statusCategory": {
+            "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "В работе"
+          }
+        },
+        "labels": [
+          "demo-workflow",
+          "discovery",
+          "h06"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10019",
+      "self": "https://memodlike.atlassian.net/rest/api/3/issue/10019",
+      "key": "CDP-7",
+      "fields": {
+        "summary": "[H07] Проверить фиксированное окно доставки",
+        "issuetype": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10013",
+          "id": "10013",
+          "description": "Проверяемая гипотеза Discovery. Сегмент, проблема, метод, порог и риск.",
+          "iconUrl": "https://memodlike.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10300?size=medium",
+          "name": "Hypothesis",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "status": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/status/10017",
+          "description": "",
+          "iconUrl": "https://memodlike.atlassian.net/",
+          "name": "Experiment",
+          "id": "10017",
+          "statusCategory": {
+            "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "В работе"
+          }
+        },
+        "labels": [
+          "demo-workflow",
+          "discovery",
+          "h07"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10020",
+      "self": "https://memodlike.atlassian.net/rest/api/3/issue/10020",
+      "key": "CDP-8",
+      "fields": {
+        "summary": "[H08] Согласовать замену при дефиците",
+        "issuetype": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10013",
+          "id": "10013",
+          "description": "Проверяемая гипотеза Discovery. Сегмент, проблема, метод, порог и риск.",
+          "iconUrl": "https://memodlike.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10300?size=medium",
+          "name": "Hypothesis",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "status": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/status/10018",
+          "description": "",
+          "iconUrl": "https://memodlike.atlassian.net/",
+          "name": "Validated → Delivery",
+          "id": "10018",
+          "statusCategory": {
+            "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Готово"
+          }
+        },
+        "labels": [
+          "demo-workflow",
+          "discovery",
+          "h08"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10021",
+      "self": "https://memodlike.atlassian.net/rest/api/3/issue/10021",
+      "key": "CDP-9",
+      "fields": {
+        "summary": "[H09] Оценить условия закупки только с цифровой оплатой",
+        "issuetype": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10013",
+          "id": "10013",
+          "description": "Проверяемая гипотеза Discovery. Сегмент, проблема, метод, порог и риск.",
+          "iconUrl": "https://memodlike.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10300?size=medium",
+          "name": "Hypothesis",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "status": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/status/10019",
+          "description": "",
+          "iconUrl": "https://memodlike.atlassian.net/",
+          "name": "Invalidated",
+          "id": "10019",
+          "statusCategory": {
+            "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Готово"
+          }
+        },
+        "labels": [
+          "demo-workflow",
+          "discovery",
+          "h09"
+        ]
+      }
+    }
+  ],
+  "isLast": true
+}

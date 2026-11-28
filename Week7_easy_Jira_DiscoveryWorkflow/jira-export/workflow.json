@@ -1,0 +1,428 @@
+{
+  "self": "https://jira-wfl-prd-apso-01.ap-south-1.sp.prod.atl-paas.net/rest/api/3/workflows/search?expand=values.transitions&queryString=CDP%20·%20Customer%20Discovery%20Workflow",
+  "maxResults": 50,
+  "startAt": 0,
+  "total": 1,
+  "isLast": true,
+  "statuses": [
+    {
+      "id": "10015",
+      "statusReference": "10015",
+      "name": "Customer Interviews",
+      "statusCategory": "IN_PROGRESS",
+      "scope": {
+        "type": "GLOBAL"
+      },
+      "description": ""
+    },
+    {
+      "id": "10011",
+      "statusReference": "10011",
+      "name": "Backlog гипотез",
+      "statusCategory": "TODO",
+      "scope": {
+        "type": "GLOBAL"
+      },
+      "description": ""
+    },
+    {
+      "id": "10012",
+      "statusReference": "10012",
+      "name": "Ready for Discovery",
+      "statusCategory": "TODO",
+      "scope": {
+        "type": "GLOBAL"
+      },
+      "description": ""
+    },
+    {
+      "id": "10013",
+      "statusReference": "10013",
+      "name": "Research Planning",
+      "statusCategory": "IN_PROGRESS",
+      "scope": {
+        "type": "GLOBAL"
+      },
+      "description": ""
+    },
+    {
+      "id": "10014",
+      "statusReference": "10014",
+      "name": "Recruiting",
+      "statusCategory": "IN_PROGRESS",
+      "scope": {
+        "type": "GLOBAL"
+      },
+      "description": ""
+    },
+    {
+      "id": "10016",
+      "statusReference": "10016",
+      "name": "Synthesis",
+      "statusCategory": "IN_PROGRESS",
+      "scope": {
+        "type": "GLOBAL"
+      },
+      "description": ""
+    },
+    {
+      "id": "10017",
+      "statusReference": "10017",
+      "name": "Experiment",
+      "statusCategory": "IN_PROGRESS",
+      "scope": {
+        "type": "GLOBAL"
+      },
+      "description": ""
+    },
+    {
+      "id": "10018",
+      "statusReference": "10018",
+      "name": "Validated → Delivery",
+      "statusCategory": "DONE",
+      "scope": {
+        "type": "GLOBAL"
+      },
+      "description": ""
+    },
+    {
+      "id": "10019",
+      "statusReference": "10019",
+      "name": "Invalidated",
+      "statusCategory": "DONE",
+      "scope": {
+        "type": "GLOBAL"
+      },
+      "description": ""
+    }
+  ],
+  "values": [
+    {
+      "scope": {
+        "type": "GLOBAL"
+      },
+      "version": {
+        "versionNumber": 2,
+        "id": "9a9c9ec3-c04c-4737-a2ee-4927d37e1ea1"
+      },
+      "id": "f8a75799-b214-4e89-9cd9-126747126456",
+      "name": "CDP · Customer Discovery Workflow",
+      "description": "Гипотезы по B2B-поставкам. Интервью, эксперимент и документированное решение.",
+      "isEditable": true,
+      "startPointLayout": {
+        "x": -245.0,
+        "y": 260.0
+      },
+      "statuses": [
+        {
+          "statusReference": "10011",
+          "layout": {
+            "x": 40.0,
+            "y": 280.0
+          },
+          "properties": {},
+          "deprecated": false
+        },
+        {
+          "statusReference": "10012",
+          "layout": {
+            "x": 370.0,
+            "y": 165.0
+          },
+          "properties": {},
+          "deprecated": false
+        },
+        {
+          "statusReference": "10013",
+          "layout": {
+            "x": 700.0,
+            "y": 280.0
+          },
+          "properties": {},
+          "deprecated": false
+        },
+        {
+          "statusReference": "10014",
+          "layout": {
+            "x": 1030.0,
+            "y": 165.0
+          },
+          "properties": {},
+          "deprecated": false
+        },
+        {
+          "statusReference": "10015",
+          "layout": {
+            "x": 1360.0,
+            "y": 280.0
+          },
+          "properties": {},
+          "deprecated": false
+        },
+        {
+          "statusReference": "10016",
+          "layout": {
+            "x": 1690.0,
+            "y": 165.0
+          },
+          "properties": {},
+          "deprecated": false
+        },
+        {
+          "statusReference": "10017",
+          "layout": {
+            "x": 2020.0,
+            "y": 280.0
+          },
+          "properties": {},
+          "deprecated": false
+        },
+        {
+          "statusReference": "10018",
+          "layout": {
+            "x": 2360.0,
+            "y": 100.0
+          },
+          "properties": {},
+          "deprecated": false
+        },
+        {
+          "statusReference": "10019",
+          "layout": {
+            "x": 2360.0,
+            "y": 455.0
+          },
+          "properties": {},
+          "deprecated": false
+        }
+      ],
+      "transitions": [
+        {
+          "id": "1",
+          "type": "INITIAL",
+          "toStatusReference": "10011",
+          "links": [],
+          "name": "Зарегистрировать гипотезу",
+          "description": "",
+          "actions": [],
+          "validators": [],
+          "triggers": [],
+          "properties": {}
+        },
+        {
+          "id": "11",
+          "type": "DIRECTED",
+          "toStatusReference": "10012",
+          "links": [
+            {
+              "fromStatusReference": "10011"
+            }
+          ],
+          "name": "Принять в Discovery",
+          "description": "",
+          "actions": [],
+          "validators": [],
+          "triggers": [],
+          "properties": {}
+        },
+        {
+          "id": "21",
+          "type": "DIRECTED",
+          "toStatusReference": "10013",
+          "links": [
+            {
+              "fromStatusReference": "10012"
+            }
+          ],
+          "name": "Начать планирование",
+          "description": "",
+          "actions": [],
+          "validators": [],
+          "triggers": [],
+          "properties": {}
+        },
+        {
+          "id": "31",
+          "type": "DIRECTED",
+          "toStatusReference": "10014",
+          "links": [
+            {
+              "fromStatusReference": "10013"
+            }
+          ],
+          "name": "Утвердить план",
+          "description": "",
+          "actions": [],
+          "validators": [],
+          "triggers": [],
+          "properties": {}
+        },
+        {
+          "id": "41",
+          "type": "DIRECTED",
+          "toStatusReference": "10015",
+          "links": [
+            {
+              "fromStatusReference": "10014"
+            }
+          ],
+          "name": "Подтвердить выборку",
+          "description": "",
+          "actions": [],
+          "validators": [],
+          "triggers": [],
+          "properties": {}
+        },
+        {
+          "id": "51",
+          "type": "DIRECTED",
+          "toStatusReference": "10016",
+          "links": [
+            {
+              "fromStatusReference": "10015"
+            }
+          ],
+          "name": "Завершить интервью",
+          "description": "",
+          "actions": [],
+          "validators": [],
+          "triggers": [],
+          "properties": {}
+        },
+        {
+          "id": "61",
+          "type": "DIRECTED",
+          "toStatusReference": "10015",
+          "links": [
+            {
+              "fromStatusReference": "10016",
+              "fromPort": 0,
+              "toPort": 0
+            }
+          ],
+          "name": "Добрать интервью",
+          "description": "",
+          "actions": [],
+          "validators": [],
+          "triggers": [],
+          "properties": {}
+        },
+        {
+          "id": "71",
+          "type": "DIRECTED",
+          "toStatusReference": "10017",
+          "links": [
+            {
+              "fromStatusReference": "10016"
+            }
+          ],
+          "name": "Запустить эксперимент",
+          "description": "",
+          "actions": [],
+          "validators": [
+            {
+              "ruleKey": "system:validate-field-value",
+              "parameters": {
+                "ruleType": "fieldRequired",
+                "fieldsRequired": "customfield_10044",
+                "ignoreContext": "false",
+                "errorMessage": "Заполните поле «Критерий успеха»."
+              },
+              "id": "2a8cac60-dbe4-4c5c-af16-cd8389d7a97a"
+            }
+          ],
+          "triggers": [],
+          "properties": {}
+        },
+        {
+          "id": "81",
+          "type": "DIRECTED",
+          "toStatusReference": "10016",
+          "links": [
+            {
+              "fromStatusReference": "10017",
+              "fromPort": 0,
+              "toPort": 0
+            }
+          ],
+          "name": "Пересмотреть тест",
+          "description": "",
+          "actions": [],
+          "validators": [],
+          "triggers": [],
+          "properties": {}
+        },
+        {
+          "id": "91",
+          "type": "DIRECTED",
+          "toStatusReference": "10018",
+          "links": [
+            {
+              "fromStatusReference": "10017"
+            }
+          ],
+          "name": "Передать в Delivery",
+          "description": "",
+          "actions": [],
+          "validators": [
+            {
+              "ruleKey": "system:validate-field-value",
+              "parameters": {
+                "ruleType": "fieldRequired",
+                "fieldsRequired": "customfield_10045",
+                "ignoreContext": "false",
+                "errorMessage": "Заполните поле «Вывод / learning»."
+              },
+              "id": "a7e11cf3-59d5-4d6f-bb3f-8f0e9cb9e3e6"
+            }
+          ],
+          "triggers": [],
+          "transitionScreen": {
+            "ruleKey": "system:transition-screen",
+            "parameters": {
+              "screenId": "10013"
+            },
+            "id": "ddd69b26-5f27-4124-9761-e8aa0870272b"
+          },
+          "properties": {}
+        },
+        {
+          "id": "101",
+          "type": "DIRECTED",
+          "toStatusReference": "10019",
+          "links": [
+            {
+              "fromStatusReference": "10017"
+            }
+          ],
+          "name": "Отклонить гипотезу",
+          "description": "",
+          "actions": [],
+          "validators": [
+            {
+              "ruleKey": "system:validate-field-value",
+              "parameters": {
+                "ruleType": "fieldRequired",
+                "fieldsRequired": "customfield_10045",
+                "ignoreContext": "false",
+                "errorMessage": "Заполните поле «Вывод / learning»."
+              },
+              "id": "6262083c-1da2-4d28-8097-006bc8f19454"
+            }
+          ],
+          "triggers": [],
+          "transitionScreen": {
+            "ruleKey": "system:transition-screen",
+            "parameters": {
+              "screenId": "10013"
+            },
+            "id": "e2d35468-1267-4d3e-b339-2c92c7848dc1"
+          },
+          "properties": {}
+        }
+      ],
+      "created": "2026-11-28 07:55:27.279251",
+      "updated": "2026-11-28 08:15:52.029956"
+    }
+  ]
+}

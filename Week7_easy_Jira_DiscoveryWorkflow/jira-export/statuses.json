@@ -1,0 +1,860 @@
+[
+  {
+    "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10010",
+    "id": "10010",
+    "name": "Task",
+    "subtask": false,
+    "statuses": [
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10011",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Backlog гипотез",
+        "untranslatedName": "Backlog гипотез",
+        "id": "10011",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "К выполнению"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10015",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Customer Interviews",
+        "untranslatedName": "Customer Interviews",
+        "id": "10015",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10018",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Validated → Delivery",
+        "untranslatedName": "Validated → Delivery",
+        "id": "10018",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Готово"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10016",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Synthesis",
+        "untranslatedName": "Synthesis",
+        "id": "10016",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10019",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Invalidated",
+        "untranslatedName": "Invalidated",
+        "id": "10019",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Готово"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10012",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Ready for Discovery",
+        "untranslatedName": "Ready for Discovery",
+        "id": "10012",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "К выполнению"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10013",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Research Planning",
+        "untranslatedName": "Research Planning",
+        "id": "10013",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10014",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Recruiting",
+        "untranslatedName": "Recruiting",
+        "id": "10014",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10017",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Experiment",
+        "untranslatedName": "Experiment",
+        "id": "10017",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      }
+    ]
+  },
+  {
+    "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10011",
+    "id": "10011",
+    "name": "Sub-task",
+    "subtask": true,
+    "statuses": [
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10011",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Backlog гипотез",
+        "untranslatedName": "Backlog гипотез",
+        "id": "10011",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "К выполнению"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10015",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Customer Interviews",
+        "untranslatedName": "Customer Interviews",
+        "id": "10015",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10018",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Validated → Delivery",
+        "untranslatedName": "Validated → Delivery",
+        "id": "10018",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Готово"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10016",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Synthesis",
+        "untranslatedName": "Synthesis",
+        "id": "10016",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10019",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Invalidated",
+        "untranslatedName": "Invalidated",
+        "id": "10019",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Готово"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10012",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Ready for Discovery",
+        "untranslatedName": "Ready for Discovery",
+        "id": "10012",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "К выполнению"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10013",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Research Planning",
+        "untranslatedName": "Research Planning",
+        "id": "10013",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10014",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Recruiting",
+        "untranslatedName": "Recruiting",
+        "id": "10014",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10017",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Experiment",
+        "untranslatedName": "Experiment",
+        "id": "10017",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      }
+    ]
+  },
+  {
+    "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10005",
+    "id": "10005",
+    "name": "Story",
+    "subtask": false,
+    "statuses": [
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10011",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Backlog гипотез",
+        "untranslatedName": "Backlog гипотез",
+        "id": "10011",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "К выполнению"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10015",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Customer Interviews",
+        "untranslatedName": "Customer Interviews",
+        "id": "10015",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10018",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Validated → Delivery",
+        "untranslatedName": "Validated → Delivery",
+        "id": "10018",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Готово"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10016",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Synthesis",
+        "untranslatedName": "Synthesis",
+        "id": "10016",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10019",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Invalidated",
+        "untranslatedName": "Invalidated",
+        "id": "10019",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Готово"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10012",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Ready for Discovery",
+        "untranslatedName": "Ready for Discovery",
+        "id": "10012",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "К выполнению"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10013",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Research Planning",
+        "untranslatedName": "Research Planning",
+        "id": "10013",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10014",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Recruiting",
+        "untranslatedName": "Recruiting",
+        "id": "10014",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10017",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Experiment",
+        "untranslatedName": "Experiment",
+        "id": "10017",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      }
+    ]
+  },
+  {
+    "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10012",
+    "id": "10012",
+    "name": "Bug",
+    "subtask": false,
+    "statuses": [
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10011",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Backlog гипотез",
+        "untranslatedName": "Backlog гипотез",
+        "id": "10011",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "К выполнению"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10015",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Customer Interviews",
+        "untranslatedName": "Customer Interviews",
+        "id": "10015",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10018",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Validated → Delivery",
+        "untranslatedName": "Validated → Delivery",
+        "id": "10018",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Готово"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10016",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Synthesis",
+        "untranslatedName": "Synthesis",
+        "id": "10016",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10019",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Invalidated",
+        "untranslatedName": "Invalidated",
+        "id": "10019",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Готово"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10012",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Ready for Discovery",
+        "untranslatedName": "Ready for Discovery",
+        "id": "10012",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "К выполнению"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10013",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Research Planning",
+        "untranslatedName": "Research Planning",
+        "id": "10013",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10014",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Recruiting",
+        "untranslatedName": "Recruiting",
+        "id": "10014",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10017",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Experiment",
+        "untranslatedName": "Experiment",
+        "id": "10017",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      }
+    ]
+  },
+  {
+    "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10000",
+    "id": "10000",
+    "name": "Epic",
+    "subtask": false,
+    "statuses": [
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10011",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Backlog гипотез",
+        "untranslatedName": "Backlog гипотез",
+        "id": "10011",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "К выполнению"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10015",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Customer Interviews",
+        "untranslatedName": "Customer Interviews",
+        "id": "10015",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10018",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Validated → Delivery",
+        "untranslatedName": "Validated → Delivery",
+        "id": "10018",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Готово"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10016",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Synthesis",
+        "untranslatedName": "Synthesis",
+        "id": "10016",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10019",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Invalidated",
+        "untranslatedName": "Invalidated",
+        "id": "10019",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Готово"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10012",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Ready for Discovery",
+        "untranslatedName": "Ready for Discovery",
+        "id": "10012",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "К выполнению"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10013",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Research Planning",
+        "untranslatedName": "Research Planning",
+        "id": "10013",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10014",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Recruiting",
+        "untranslatedName": "Recruiting",
+        "id": "10014",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10017",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Experiment",
+        "untranslatedName": "Experiment",
+        "id": "10017",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      }
+    ]
+  },
+  {
+    "self": "https://memodlike.atlassian.net/rest/api/3/issuetype/10013",
+    "id": "10013",
+    "name": "Hypothesis",
+    "subtask": false,
+    "statuses": [
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10011",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Backlog гипотез",
+        "untranslatedName": "Backlog гипотез",
+        "id": "10011",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "К выполнению"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10015",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Customer Interviews",
+        "untranslatedName": "Customer Interviews",
+        "id": "10015",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10018",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Validated → Delivery",
+        "untranslatedName": "Validated → Delivery",
+        "id": "10018",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Готово"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10016",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Synthesis",
+        "untranslatedName": "Synthesis",
+        "id": "10016",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10019",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Invalidated",
+        "untranslatedName": "Invalidated",
+        "id": "10019",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/3",
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Готово"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10012",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Ready for Discovery",
+        "untranslatedName": "Ready for Discovery",
+        "id": "10012",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/2",
+          "id": 2,
+          "key": "new",
+          "colorName": "blue-gray",
+          "name": "К выполнению"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10013",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Research Planning",
+        "untranslatedName": "Research Planning",
+        "id": "10013",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10014",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Recruiting",
+        "untranslatedName": "Recruiting",
+        "id": "10014",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      },
+      {
+        "self": "https://memodlike.atlassian.net/rest/api/3/status/10017",
+        "description": "",
+        "iconUrl": "https://memodlike.atlassian.net/",
+        "name": "Experiment",
+        "untranslatedName": "Experiment",
+        "id": "10017",
+        "statusCategory": {
+          "self": "https://memodlike.atlassian.net/rest/api/3/statuscategory/4",
+          "id": 4,
+          "key": "indeterminate",
+          "colorName": "yellow",
+          "name": "В работе"
+        }
+      }
+    ]
+  }
+]

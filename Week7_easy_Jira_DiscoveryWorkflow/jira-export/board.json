@@ -1,0 +1,88 @@
+{
+  "id": 3,
+  "name": "CDP board",
+  "type": "kanban",
+  "self": "https://memodlike.atlassian.net/rest/agile/1.0/board/3/configuration",
+  "location": {
+    "type": "project",
+    "key": "CDP",
+    "id": "10002",
+    "self": "https://memodlike.atlassian.net/rest/api/2/project/10002",
+    "name": "Customer Discovery — B2B Food Retail Africa"
+  },
+  "filter": {
+    "id": "10002",
+    "self": "https://memodlike.atlassian.net/rest/api/2/filter/10002"
+  },
+  "subQuery": {
+    "query": "fixVersion in unreleasedVersions() OR fixVersion is EMPTY"
+  },
+  "columnConfig": {
+    "columns": [
+      {
+        "name": "Бэклог",
+        "statuses": []
+      },
+      {
+        "name": "К исследованию",
+        "statuses": [
+          {
+            "id": "10011",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10011"
+          },
+          {
+            "id": "10012",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10012"
+          }
+        ]
+      },
+      {
+        "name": "Изучаем",
+        "statuses": [
+          {
+            "id": "10013",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10013"
+          },
+          {
+            "id": "10014",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10014"
+          },
+          {
+            "id": "10015",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10015"
+          },
+          {
+            "id": "10016",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10016"
+          }
+        ]
+      },
+      {
+        "name": "Проверяем",
+        "statuses": [
+          {
+            "id": "10017",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10017"
+          }
+        ]
+      },
+      {
+        "name": "Решение",
+        "statuses": [
+          {
+            "id": "10018",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10018"
+          },
+          {
+            "id": "10019",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10019"
+          }
+        ]
+      }
+    ],
+    "constraintType": "issueCount"
+  },
+  "ranking": {
+    "rankCustomFieldId": 10019
+  }
+}
