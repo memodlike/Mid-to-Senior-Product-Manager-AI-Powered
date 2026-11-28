@@ -14,8 +14,9 @@
 | 4 | Retention & Churn Reduction Part 2 | 🔴 Сложный | [FinanceApp: когортный анализ удержания и экономика по странам](Week4_hard_FinanceApp/) | [#w4-l3](https://memodlike.github.io/portfolio-site/#w4-l3) |
 | 5 | Jobs-to-be-Done in Action Part 1 | 🟢 Легкий | [AJTBD: десять работ клиентов цифрового автострахования](Week5_easy_AJTBD_Jobs/) | [#w5-l1](https://memodlike.github.io/portfolio-site/#w5-l1) |
 | 5 | Jobs-to-be-Done in Action Part 1 | 🟡 Средний | [AJTBD: пять гипотез о новых сегментах автострахования](Week5_medium_AJTBD_Segments/) | [#w5-l2](https://memodlike.github.io/portfolio-site/#w5-l2) |
-| 5 | Jobs-to-be-Done in Action Part 1 | 🔴 Сложный | [AJTBD: пять интервью, граф работ и решения для автострахования](Week5_hard_AJTBD_JobGraph/) | [#w5-l3](https://memodlike.github.io/portfolio-site/#w5-l3) |
+| 6 | Jobs-to-be-Done in Action Part 2 | 🔴 Сложный | [AJTBD: пять интервью, граф работ и решения для автострахования](Week6_hard_AJTBD_JobGraph/) | [#w6-l3](https://memodlike.github.io/portfolio-site/#w6-l3) |
 | 7 | Customer Discovery Process Part 1 | 🟢 Легкий | [Jabu: Customer Discovery workflow в Jira для B2B-доставки в Африке](Week7_easy_Jira_DiscoveryWorkflow/) | [#w7-l1](https://memodlike.github.io/portfolio-site/#w7-l1) |
+| 7 | Customer Discovery Process Part 1 | 🟡 Средний | [Jabu: Discovery-спринт трёх ролей в Jira — 15 Job Story, 60 SP](Week7_medium_Jira_DiscoverySprint/) | [#w7-l2](https://memodlike.github.io/portfolio-site/#w7-l2) |
 
 ## Отдельный кейс
 

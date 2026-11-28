@@ -1,0 +1,73 @@
+{
+  "id": 4,
+  "name": "CDP · Discovery Sprints",
+  "type": "scrum",
+  "estimation": {
+    "type": "field",
+    "field": {
+      "fieldId": "customfield_10036",
+      "displayName": "Story Points"
+    }
+  },
+  "columnConfig": {
+    "columns": [
+      {
+        "name": "К выполнению",
+        "statuses": [
+          {
+            "id": "10011",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10011"
+          },
+          {
+            "id": "10012",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10012"
+          }
+        ]
+      },
+      {
+        "name": "В работе",
+        "statuses": [
+          {
+            "id": "10015",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10015"
+          },
+          {
+            "id": "10016",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10016"
+          },
+          {
+            "id": "10013",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10013"
+          },
+          {
+            "id": "10014",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10014"
+          },
+          {
+            "id": "10017",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10017"
+          }
+        ]
+      },
+      {
+        "name": "Готово",
+        "statuses": [
+          {
+            "id": "10018",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10018"
+          },
+          {
+            "id": "10019",
+            "self": "https://memodlike.atlassian.net/rest/api/2/status/10019"
+          }
+        ]
+      }
+    ],
+    "constraintType": "none"
+  },
+  "filter": {
+    "id": "10003",
+    "name": "CDP · Discovery Sprints",
+    "jql": "project = CDP AND labels = discovery-sprints ORDER BY Rank ASC"
+  }
+}
