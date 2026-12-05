@@ -6,3 +6,9 @@ DZ_week2_hard/
 .DS_Store
 .claude/
 audit-2026-10-26/
+
+# Local tool logs and internal audits (not part of the public submission)
+.playwright-mcp/
+__pycache__/
+Week8_hard_Jira_ImpactEffort/AUDIT_ANTIGRAVITY.md
+Week8_hard_Jira_ImpactEffort/audit-antigravity.md

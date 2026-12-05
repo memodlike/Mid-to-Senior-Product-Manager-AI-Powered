@@ -17,6 +17,7 @@
 | 6 | Jobs-to-be-Done in Action Part 2 | 🔴 Сложный | [AJTBD: пять интервью, граф работ и решения для автострахования](Week6_hard_AJTBD_JobGraph/) | [#w6-l3](https://memodlike.github.io/portfolio-site/#w6-l3) |
 | 7 | Customer Discovery Process Part 1 | 🟢 Легкий | [Jabu: Customer Discovery workflow в Jira для B2B-доставки в Африке](Week7_easy_Jira_DiscoveryWorkflow/) | [#w7-l1](https://memodlike.github.io/portfolio-site/#w7-l1) |
 | 7 | Customer Discovery Process Part 1 | 🟡 Средний | [Jabu: Discovery-спринт трёх ролей в Jira — 15 Job Story, 60 SP](Week7_medium_Jira_DiscoverySprint/) | [#w7-l2](https://memodlike.github.io/portfolio-site/#w7-l2) |
+| 8 | Customer Discovery Process Part 2 | 🔴 Сложный | [Jabu: приоритизация Discovery-задач по Impact/Effort в Jira — матрица, критический путь, Monte Carlo](Week8_hard_Jira_ImpactEffort/) | [#w8-l3](https://memodlike.github.io/portfolio-site/#w8-l3) |
 
 ## Отдельный кейс
 

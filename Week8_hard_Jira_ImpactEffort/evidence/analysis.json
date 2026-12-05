@@ -1,0 +1,213 @@
+{
+ "critical_path_sp": 38,
+ "critical_path": [
+  "CDP-12",
+  "CDP-13",
+  "CDP-14",
+  "CDP-17",
+  "CDP-19",
+  "CDP-20",
+  "CDP-21",
+  "CDP-24"
+ ],
+ "critical_path_if_cdp19_is_5sp": 35,
+ "feasible_order": [
+  "CDP-10",
+  "CDP-12",
+  "CDP-11",
+  "CDP-13",
+  "CDP-15",
+  "CDP-14",
+  "CDP-16",
+  "CDP-17",
+  "CDP-18",
+  "CDP-19",
+  "CDP-20",
+  "CDP-23",
+  "CDP-21",
+  "CDP-22",
+  "CDP-24"
+ ],
+ "tied_quotients": {
+  "4/3": 2,
+  "1": 5,
+  "4/5": 4
+ },
+ "tasks_in_ties": 11,
+ "alternative_rankings": {
+  "i_times_e": {
+   "CDP-23": 12,
+   "CDP-21": 13,
+   "CDP-10": 9,
+   "CDP-12": 10,
+   "CDP-15": 11,
+   "CDP-18": 1,
+   "CDP-20": 2,
+   "CDP-24": 3,
+   "CDP-11": 14,
+   "CDP-22": 15,
+   "CDP-13": 5,
+   "CDP-14": 6,
+   "CDP-16": 7,
+   "CDP-17": 8,
+   "CDP-19": 4
+  },
+  "i_squared_over_e": {
+   "CDP-23": 1,
+   "CDP-21": 3,
+   "CDP-10": 2,
+   "CDP-12": 4,
+   "CDP-15": 5,
+   "CDP-18": 6,
+   "CDP-20": 7,
+   "CDP-24": 8,
+   "CDP-11": 13,
+   "CDP-22": 14,
+   "CDP-13": 9,
+   "CDP-14": 10,
+   "CDP-16": 11,
+   "CDP-17": 12,
+   "CDP-19": 15
+  }
+ },
+ "monte_carlo": {
+  "seed": 42,
+  "runs": 5000,
+  "places": {
+   "CDP-23": {
+    "median": 2.0,
+    "p10": 1,
+    "p90": 6,
+    "min": 1,
+    "max": 11,
+    "top3_share": 0.71
+   },
+   "CDP-21": {
+    "median": 3.0,
+    "p10": 1,
+    "p90": 8,
+    "min": 1,
+    "max": 13,
+    "top3_share": 0.592
+   },
+   "CDP-10": {
+    "median": 4.0,
+    "p10": 1,
+    "p90": 9,
+    "min": 1,
+    "max": 14,
+    "top3_share": 0.478
+   },
+   "CDP-12": {
+    "median": 6.0,
+    "p10": 2,
+    "p90": 11,
+    "min": 1,
+    "max": 15,
+    "top3_share": 0.277
+   },
+   "CDP-15": {
+    "median": 6.0,
+    "p10": 2,
+    "p90": 12,
+    "min": 1,
+    "max": 15,
+    "top3_share": 0.245
+   },
+   "CDP-18": {
+    "median": 9.0,
+    "p10": 4,
+    "p90": 13,
+    "min": 1,
+    "max": 15,
+    "top3_share": 0.068
+   },
+   "CDP-20": {
+    "median": 9.0,
+    "p10": 4,
+    "p90": 13,
+    "min": 1,
+    "max": 15,
+    "top3_share": 0.054
+   },
+   "CDP-24": {
+    "median": 9.0,
+    "p10": 5,
+    "p90": 13,
+    "min": 1,
+    "max": 15,
+    "top3_share": 0.03
+   },
+   "CDP-11": {
+    "median": 9.0,
+    "p10": 2,
+    "p90": 15,
+    "min": 1,
+    "max": 15,
+    "top3_share": 0.196
+   },
+   "CDP-22": {
+    "median": 9.0,
+    "p10": 2,
+    "p90": 15,
+    "min": 1,
+    "max": 15,
+    "top3_share": 0.18
+   },
+   "CDP-13": {
+    "median": 10.0,
+    "p10": 4,
+    "p90": 14,
+    "min": 1,
+    "max": 15,
+    "top3_share": 0.052
+   },
+   "CDP-14": {
+    "median": 10.0,
+    "p10": 5,
+    "p90": 14,
+    "min": 1,
+    "max": 15,
+    "top3_share": 0.047
+   },
+   "CDP-16": {
+    "median": 10.0,
+    "p10": 5,
+    "p90": 14,
+    "min": 1,
+    "max": 15,
+    "top3_share": 0.037
+   },
+   "CDP-17": {
+    "median": 10.0,
+    "p10": 5,
+    "p90": 14,
+    "min": 1,
+    "max": 15,
+    "top3_share": 0.033
+   },
+   "CDP-19": {
+    "median": 15.0,
+    "p10": 12,
+    "p90": 15,
+    "min": 6,
+    "max": 15,
+    "top3_share": 0.0
+   }
+  }
+ },
+ "tasks_serving_one_hypothesis_only": {
+  "h02": [],
+  "h04": [
+   "CDP-18"
+  ],
+  "h06": []
+ },
+ "two_of_two_pass_probability": {
+  "0.5": 0.25,
+  "0.7": 0.49,
+  "0.8": 0.64,
+  "0.8333": 0.694
+ },
+ "nielsen_landauer_two_users": 0.524
+}
