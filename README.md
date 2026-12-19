@@ -20,6 +20,7 @@
 | 8 | Customer Discovery Process Part 2 | 🔴 Сложный | [Jabu: приоритизация Discovery-задач по Impact/Effort в Jira — матрица, критический путь, Monte Carlo](Week8_hard_Jira_ImpactEffort/) | [#w8-l3](https://memodlike.github.io/portfolio-site/#w8-l3) |
 | 9 | Team Management as a CPO Part 1 | 🟢 Легкий | [Jabu: velocity падает, ретро молчит — диагностика до действий, меры и отслеживание](Week9_easy_TeamManagement/) | [#w9-l1](https://memodlike.github.io/portfolio-site/#w9-l1) |
 | 9 | Team Management as a CPO Part 1 | 🟡 Средний | [Команда из 9.1 растёт с 7 до 13 человек: схема, ответственность, риски роста и практики](Week9_medium_TeamStructure/) | [#w9-l2](https://memodlike.github.io/portfolio-site/#w9-l2) |
+| 10 | Team Management as a CPO Part 2 | 🔴 Сложный | [Онбординг разработчика: план первых двух недель — подготовка, встречи, наставник, первые задачи, обзор 16 исследований](Week10_hard_DevOnboarding/) | [#w10-l3](https://memodlike.github.io/portfolio-site/#w10-l3) |
 
 ## Отдельный кейс
 

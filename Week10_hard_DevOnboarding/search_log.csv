@@ -1,0 +1,32 @@
+дата,база,запрос,найдено,отобрано,причина_исключения
+2026-12-19,OpenAlex (scholar-search),Does mentoring matter multidisciplinary meta-analysis Eby,6,0,не вернуло Eby 2008 (нашли далее через Crossref/PMC)
+2026-12-19,OpenAlex (scholar-search),Struggle to succeed Begel Simon new software developers,6,1,неверная версия статьи / дубль Sharma 2020
+2026-12-19,OpenAlex (scholar-search),Onboarding in software teams tasks and strategies Ju ICSE,6,1,дубли / узкие кейсы SPL
+2026-12-19,OpenAlex (scholar-search),Exploring onboarding success organizational commitment turnover Sharma Stol,6,1,диссертации / локальные журналы
+2026-12-19,OpenAlex (scholar-search),systematic literature review barriers newcomers open source Steinmacher,6,1,дубль SLR 2024 / диссертации
+2026-12-19,OpenAlex (scholar-search),cognitive architecture instructional design 20 years later Sweller,6,1,дубль Sweller 2019 / смежные дисциплины
+2026-12-19,OpenAlex (scholar-search),buddy onboarding newcomer software engineering Microsoft,8,2,дубль Sharma 2020 / общие главы Agile
+2026-12-19,OpenAlex (scholar-search),meeting overload developer productivity interruption cost,8,1,Copilot/LLM-статьи / широкий обзор инфоперегрузки
+2026-12-19,OpenAlex (scholar-search),organizational socialization newcomer adjustment meta-analysis,15,3,вне фокуса / диссертации / тезисы / дубли / закрытый текст без OA
+2026-12-19,OpenAlex (scholar-search),socialization tactics meta-analysis Saks Ashforth Gruman,12,1,узкие страновые выборки / дубль Bauer 2025 / слабые журналы
+2026-12-19,OpenAlex (scholar-search),mentoring meta-analysis Eby Allen Evans DuBois,12,0,youth mentoring и не-IT-контекст (искали Eby 2008 отдельно)
+2026-12-19,OpenAlex (scholar-search),onboarding software developers Begel Simon Ju Sharma Stol,4,0,узкое пересечение всех фамилий (разбито на q11–q13)
+2026-12-19,OpenAlex (scholar-search),newcomers barriers open source software Steinmacher,12,2,дубли / диссертации / частные кейсы без SLR
+2026-12-19,OpenAlex (scholar-search),cognitive load theory Sweller working memory instructional design,12,1,музыкальное и мультимедиа-обучение / старые версии
+2026-12-19,OpenAlex (scholar-search),SPACE developer productivity Forsgren Zimmermann,10,1,GenAI/Copilot-статьи вне онбординга / дубль SPACE
+2026-12-19,OpenAlex (scholar-search),onboarding buddy mentor burnout burden negative effects counter,10,0,"психиатрия, школы, ритейл / вне онбординга ПО"
+2026-12-19,OpenAlex (scholar-search),Van Maanen Schein organizational socialization theory,8,1,дубль Saks 2007 / книги без OA / старые рабочие бумаги
+2026-12-19,OpenAlex+arXiv (literature-review),developer onboarding first two weeks software team mentoring socialization cognitive load,20,4,"вне темы (медсёстры, турагентства, геймдев-выпускники, прочее)"
+2026-12-19,arXiv API (paper-lookup),"all:""developer onboarding"" OR all:""onboarding software""",10,0,«onboard software» = спутники/БПЛА; остальные — ADR/LLM вне фокуса
+2026-12-19,Tavily Web,site:handbook.gitlab.com engineering onboarding checklist buddy first week,8,1,прочие ролевые страницы (оставлен общий onboarding-buddies)
+2026-12-19,Tavily Web,site:hbr.org OR site:microsoft.com onboarding buddy Microsoft survey,8,1,"дубль Rodeghero 2021 / общие блоги (взят MS Research как доп. сверка, не дублируется)"
+2026-12-19,Tavily Web,Exploring onboarding success Sharma Stol pdf OR cora.ucc.ie,6,1,дубли / ResearchGate / главы со ссылкой
+2026-12-19,Tavily Web,Begel Simon 2008 Struggles OR Novice software developers all over again pdf,6,1,дубли и вторичные цитаты (взята авторская PDF-копия ICER 2008)
+2026-12-19,Tavily Web,New Horizons for Newcomer Organizational Socialization Bauer 2024 2025,6,1,дубли / Scribd / записи каталога (взят Figshare OA PDF)
+2026-12-19,Tavily Web,Socialization tactics Saks Uggerslev Fassina 2007 pdf,5,1,закрытый полный текст (взята официальная аннотация ERIC)
+2026-12-19,Tavily Web,Does mentoring matter Eby 2008 PMC2352144,5,1,закрытый XML (взята официальная аннотация PMC)
+2026-12-19,Tavily Web,The SPACE of Developer Productivity Forsgren 2021 pdf,5,1,блоги-пересказы / paywall ACM (взята запись Microsoft Research)
+2026-12-19,Tavily Web,systematic literature review barriers newcomers Steinmacher 2015 pdf,5,1,закрытый полный текст (взята официальная аннотация ScienceDirect)
+2026-12-19,Tavily Web,Toward a Theory of Organizational Socialization Van Maanen Schein 1979 pdf,5,0,вторичные диссертации/рабочие бумаги; база отражена через Bauer 2025 и Saks 2007
+2026-12-19,Direct URL (Week9 ref),https://dora.dev/guides/dora-metrics/,1,1,прямое открытие официального руководства DORA
+2026-12-19,Direct URL (Week9 ref),SHRM Foundation Onboarding-New-Employees.pdf (Bauer 2010),1,1,прямое открытие официального PDF SHRM Foundation
