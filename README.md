@@ -21,6 +21,8 @@
 | 9 | Team Management as a CPO Part 1 | 🟢 Легкий | [Jabu: velocity падает, ретро молчит — диагностика до действий, меры и отслеживание](Week9_easy_TeamManagement/) | [#w9-l1](https://memodlike.github.io/portfolio-site/#w9-l1) |
 | 9 | Team Management as a CPO Part 1 | 🟡 Средний | [Команда из 9.1 растёт с 7 до 13 человек: схема, ответственность, риски роста и практики](Week9_medium_TeamStructure/) | [#w9-l2](https://memodlike.github.io/portfolio-site/#w9-l2) |
 | 10 | Team Management as a CPO Part 2 | 🔴 Сложный | [Онбординг разработчика: план первых двух недель — подготовка, встречи, наставник, первые задачи, обзор 16 исследований](Week10_hard_DevOnboarding/) | [#w10-l3](https://memodlike.github.io/portfolio-site/#w10-l3) |
+| 11 | Technical Program Management in BigTech Part 1 | 🟢 Легкий | [ChatGPT для детей: план проекта от старта до первой версии](Week11_easy_KidsGPT_ProjectPlan/) | [#w11-l1](https://memodlike.github.io/portfolio-site/#w11-l1) |
+| 11 | Technical Program Management in BigTech Part 1 | 🟡 Средний | [ChatGPT для детей: болезнь инженера, смена архитектуры и срочное демо](Week11_medium_KidsGPT_Incidents/) | [#w11-l2](https://memodlike.github.io/portfolio-site/#w11-l2) |
 
 ## Отдельный кейс
 
